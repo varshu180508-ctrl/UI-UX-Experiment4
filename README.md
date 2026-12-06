@@ -27,10 +27,6 @@ Upload the exported project files to the GitHub repository.
 
 Verify the uploaded files in the GitHub repository.
 
-Output:
-<img width="909" height="491" alt="image" src="https://github.com/user-attachments/assets/3964054a-cbb9-48ed-8a78-57feaa07e5a4" /># UI-UX-Experiment4
-
-
 ## Output:
 <img width="909" height="491" alt="image" src="https://github.com/user-attachments/assets/9df64f71-807f-4431-a6a8-d7bc39de36ea" />
 
